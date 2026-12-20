@@ -1,0 +1,8 @@
+// The demo builds against the cp in this checkout. GOWORK=off builds it
+// against the release in go.mod instead.
+go 1.25.0
+
+use (
+	.
+	../..
+)
